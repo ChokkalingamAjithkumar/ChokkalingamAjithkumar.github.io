@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ajithkumar C | Senior .NET MAUI Engineer & Technical Lead</title>
+<meta name="description" content="Senior .NET MAUI engineer and technical lead with about 6 years of experience in enterprise mobile, desktop and web apps across fintech, logistics and travel.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=IBM+Plex+Sans:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#F2F4F9; --surface:#FFFFFF; --ink:#161A33; --muted:#555B7A; --line:#D9DDEA;
+  --accent:#512BD4; --accent-ink:#FFFFFF; --soft:#E9E4FB; --ok:#0B7A66;
+  --display:"Bricolage Grotesque","Segoe UI",system-ui,sans-serif;
+  --body:"IBM Plex Sans","Segoe UI",system-ui,sans-serif;
+  color-scheme:light;
+}
+@media (prefers-color-scheme:dark){
+  :root{--bg:#10122A;--surface:#181B3A;--ink:#EDEFFA;--muted:#A3A9CC;--line:#2B2F58;--accent:#9C86F5;--accent-ink:#10122A;--soft:#25205A;--ok:#4FD1B5;color-scheme:dark}
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 1.0625rem/1.65 var(--body)}
+a{color:var(--accent)}
+a:focus-visible,button:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:4px}
+.wrap{max-width:1040px;margin:0 auto;padding:0 24px}
+h1,h2,h3{font-family:var(--display);line-height:1.1;margin:0}
+h2{font-size:clamp(1.7rem,3.5vw,2.3rem);font-weight:800;margin-bottom:28px}
+section{padding:72px 0;border-top:1px solid var(--line)}
+p{margin:0 0 1em;max-width:68ch}
+
+nav{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:60px}
+nav strong{font:800 1.1rem var(--display)}
+nav ul{display:flex;gap:22px;list-style:none;margin:0;padding:0;font-size:.95rem}
+nav ul a{color:var(--muted);text-decoration:none}
+nav ul a:hover{color:var(--ink)}
+
+.hero{padding:72px 0 80px;border-top:0}
+.hero .wrap{display:grid;grid-template-columns:1.2fr .8fr;gap:48px;align-items:center}
+.hero h1{font-size:clamp(2.4rem,6vw,4.2rem);font-weight:800;letter-spacing:-.02em;margin-bottom:18px}
+.hero .role{font:500 1.2rem var(--display);color:var(--accent);margin-bottom:18px}
+.btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.btn{display:inline-block;padding:12px 22px;border-radius:10px;font-weight:500;text-decoration:none;border:2px solid var(--accent)}
+.btn.main{background:var(--accent);color:var(--accent-ink)}
+.btn.alt{color:var(--accent)}
+.btn:hover{transform:translateY(-2px)}
+
+.phone{justify-self:center;width:260px;border:3px solid var(--ink);border-radius:36px;padding:26px 18px 22px;background:var(--surface);position:relative;box-shadow:12px 12px 0 var(--soft)}
+.phone::before{content:"";position:absolute;top:10px;left:50%;width:60px;height:6px;margin-left:-30px;border-radius:3px;background:var(--ink)}
+.phone .row{display:flex;justify-content:space-between;align-items:center;padding:12px 0;border-bottom:1px solid var(--line);font-size:.9rem}
+.phone .row:last-child{border:0}
+.phone .row b{font:700 1.15rem var(--display)}
+.phone .title{font:700 .95rem var(--display);margin:6px 0 4px}
+.tag{display:inline-block;font-size:.8rem;padding:2px 10px;border-radius:99px;background:var(--soft);color:var(--accent)}
+.tag.done{color:var(--ok)}
+.bar{height:8px;border-radius:4px;background:var(--line);margin:8px 0 2px;overflow:hidden}
+.bar i{display:block;height:100%;width:100%;background:var(--accent);transform-origin:left;animation:fill 1.6s .3s ease-out both}
+@keyframes fill{from{transform:scaleX(0)}}
+
+.timeline{border-left:3px solid var(--line);margin-left:6px;padding-left:28px;display:grid;gap:36px}
+.job{position:relative}
+.job::before{content:"";position:absolute;left:-37px;top:8px;width:15px;height:15px;border-radius:50%;background:var(--accent);border:3px solid var(--bg)}
+.job h3{font-size:1.3rem;font-weight:700}
+.job .meta{color:var(--muted);font-size:.95rem;margin:4px 0 10px}
+.job ul{margin:0;padding-left:20px;max-width:72ch}
+.job li{margin-bottom:6px}
+
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:20px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:24px}
+.card h3{font-size:1.15rem;font-weight:700;margin-bottom:10px}
+.card p{margin:0;font-size:1rem}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips span{font-size:.9rem;padding:4px 12px;border-radius:8px;background:var(--soft);color:var(--ink)}
+.stack{margin-top:14px;font-size:.9rem;color:var(--muted)}
+
+.contact a.big{font:700 clamp(1.2rem,3.5vw,1.9rem) var(--display);word-break:break-all}
+.links{display:flex;flex-wrap:wrap;gap:20px;margin-top:18px}
+footer{padding:28px 0 40px;color:var(--muted);font-size:.9rem;border-top:1px solid var(--line)}
+
+@media (max-width:760px){
+  .hero .wrap{grid-template-columns:1fr}
+  nav ul{gap:14px;font-size:.85rem}
+  nav strong{display:none}
+  section{padding:52px 0}
+}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;scroll-behavior:auto!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<nav aria-label="Main">
+  <div class="wrap">
+    <strong>Ajithkumar C</strong>
+    <ul>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="wrap">
+    <div>
+      <h1>I move enterprise apps to .NET MAUI and make them fast.</h1>
+      <p class="role">Ajithkumar C, Senior .NET MAUI Engineer & Technical Lead</p>
+      <p>About 6 years building mobile, desktop and web apps for fintech, logistics and travel. I lead developers, set the architecture standards, and ship apps used by 400K+ people.</p>
+      <div class="btns">
+        <a class="btn main" href="#projects">See my projects</a>
+        <a class="btn alt" href="#contact">Get in touch</a>
+      </div>
+    </div>
+    <div class="phone" role="img" aria-label="Illustration of a migration dashboard: 4 apps moved from Xamarin.Forms to .NET MAUI, 6 developers, 55 percent faster, 77 percent fewer crashes">
+      <div class="title">Xamarin.Forms to .NET MAUI</div>
+      <span class="tag done">Migration complete</span>
+      <div class="bar"><i></i></div>
+      <div class="row"><span>Apps migrated</span><b>4</b></div>
+      <div class="row"><span>Developers led</span><b>6</b></div>
+      <div class="row"><span>Faster screens</span><b>55%</b></div>
+      <div class="row"><span>Fewer crashes</span><b>77%</b></div>
+    </div>
+  </div>
+</header>
+
+<section id="about">
+  <div class="wrap">
+    <h2>About me</h2>
+    <p>I’m a senior .NET engineer and technical lead. At MKS Vision I led a team of 6 developers through moving enterprise Xamarin.Forms apps to .NET MAUI, running code reviews and setting the team’s MVVM, dependency injection and Clean Architecture standards.</p>
+    <p>I care about apps that stay stable and quick on weak networks: offline-first sync, secure sign-in with MSAL, and good monitoring with Sentry and UXCam. I have also worked directly with UK clients across time zones.</p>
+  </div>
+</section>
+
+<section id="experience">
+  <div class="wrap">
+    <h2>Experience</h2>
+    <div class="timeline">
+      <article class="job">
+        <h3>Senior .NET Developer, MKS Vision Pvt Ltd</h3>
+        <div class="meta">Aug 2025 to present · Fintech & enterprise apps</div>
+        <ul>
+          <li>Led 6 developers on the Xamarin.Forms to .NET MAUI migration, with code reviews and MVVM/DI standards.</li>
+          <li>Migrated the AFF Loan App and First Cash Pawn Marketplace, defining project structure and conventions.</li>
+          <li>Built secure sign-in with MSAL and OAuth 2.0, including silent token refresh and secure storage.</li>
+          <li>Designed REST APIs in ASP.NET Core using Clean Architecture and CQRS.</li>
+          <li>Added Firebase push notifications and Google Analytics.</li>
+        </ul>
+      </article>
+      <article class="job">
+        <h3>.NET Developer, Encubate Tech</h3>
+        <div class="meta">Feb 2025 to Jul 2025 · Travel, booking & UK client projects</div>
+        <ul>
+          <li>Worked directly with the UK client JFC on the Your Epic Home project, across IST and UK time zones.</li>
+          <li>Built travel and booking apps with Xamarin and .NET MAUI.</li>
+          <li>Designed offline-first data handling: SQLite storage that syncs to the server when the network returns.</li>
+          <li>Set up Azure DevOps CI/CD pipelines and third-party API integrations.</li>
+        </ul>
+      </article>
+      <article class="job">
+        <h3>.NET Developer, MSC Technology</h3>
+        <div class="meta">Nov 2020 to Feb 2025 · Logistics & shipping</div>
+        <ul>
+          <li>Built and maintained a shipping app with 400K+ active users on Android and iOS.</li>
+          <li>Added multi-language support with .resx files and runtime language switching.</li>
+          <li>Engineered an asynchronous offline sync engine, and cut production crashes by 50%.</li>
+          <li>Built WPF desktop tools for internal operations.</li>
+        </ul>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="skills">
+  <div class="wrap">
+    <h2>Skills</h2>
+    <div class="grid">
+      <div class="card"><h3>Mobile</h3><div class="chips"><span>.NET MAUI</span><span>Xamarin.Forms</span><span>Android</span><span>iOS</span><span>Localization</span><span>Offline sync</span></div></div>
+      <div class="card"><h3>Backend & web</h3><div class="chips"><span>C#</span><span>ASP.NET Core</span><span>REST APIs</span><span>Blazor</span><span>Razor</span><span>JavaScript</span><span>TypeScript</span></div></div>
+      <div class="card"><h3>Architecture</h3><div class="chips"><span>MVVM</span><span>Clean Architecture</span><span>CQRS</span><span>Microservices</span><span>Repository pattern</span><span>Dependency injection</span></div></div>
+      <div class="card"><h3>Security</h3><div class="chips"><span>MSAL</span><span>OAuth 2.0</span><span>Secure storage</span><span>Token management</span></div></div>
+      <div class="card"><h3>Cloud & DevOps</h3><div class="chips"><span>Azure DevOps CI/CD</span><span>Git</span><span>GitHub</span><span>Firebase</span><span>Azure Notification Hub</span></div></div>
+      <div class="card"><h3>Quality & monitoring</h3><div class="chips"><span>Sentry</span><span>UXCam</span><span>App Center</span><span>SonarCloud</span><span>SonarQube</span><span>SQLite</span><span>WPF</span></div></div>
+    </div>
+  </div>
+</section>
+
+<section id="projects">
+  <div class="wrap">
+    <h2>Projects</h2>
+    <div class="grid">
+      <article class="card">
+        <h3>AFF Loan App & First Cash Pawn Marketplace</h3>
+        <p>Led a 6-person team moving high-volume consumer fintech apps from Xamarin to .NET MAUI. Modernized the UI structure, secured local storage and tuned API calls, improving responsiveness by up to 55%.</p>
+        <p class="stack">.NET MAUI, C#, MSAL, OAuth 2.0, SQLite</p>
+      </article>
+      <article class="card">
+        <h3>Enterprise logistics & shipping platform</h3>
+        <p>A multi-language mobile platform for 400K+ users worldwide, with WPF tools for operations. An offline sync engine keeps field data safe on weak networks, and crashes dropped by 50%.</p>
+        <p class="stack">Xamarin.Forms, WPF, SQLite, Azure Notification Hub</p>
+      </article>
+      <article class="card">
+        <h3>Your Epic Home (UK client)</h3>
+        <p>Travel and booking app delivered for a UK client, working with their team on requirements, progress updates and releases across time zones.</p>
+        <p class="stack">Xamarin, .NET MAUI, Azure DevOps</p>
+      </article>
+    </div>
+    <p style="margin-top:24px">Some of this work is for companies and clients, so the source code is private. More public samples are on <a href="https://github.com/ChokkalingamAjithkumar">my GitHub</a>.</p>
+  </div>
+</section>
+
+<section id="education">
+  <div class="wrap">
+    <h2>Education</h2>
+    <p><strong>Master of Computer Applications (MCA)</strong>, 87% with distinction, 2018.<br>Christ Engineering College, Pondicherry University.</p>
+  </div>
+</section>
+
+<section id="contact" class="contact">
+  <div class="wrap">
+    <h2>Let’s talk</h2>
+    <p>I’m open to technical lead and senior .NET roles, and happy to relocate anywhere in India.</p>
+    <a class="big" href="mailto:chokkalingamajithkumar@gmail.com">chokkalingamajithkumar@gmail.com</a>
+    <div class="links">
+      <a href="https://github.com/ChokkalingamAjithkumar">GitHub</a>
+      <a href="https://www.linkedin.com/in/YOUR_LINKEDIN_ID">LinkedIn</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">© 2026 Ajithkumar C. Built with HTML and CSS, hosted on GitHub Pages.</div>
+</footer>
+
+</body>
+</html>
